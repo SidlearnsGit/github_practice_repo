@@ -1,5 +1,7 @@
 name: basic workflow
-on: workflow_dispatch
+on:
+  push: 
+    workflow_dispatch:
 jobs:
   job-01:
       runs-on: ubuntu-latest
