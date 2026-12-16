@@ -5,6 +5,6 @@ jobs:
       runs-on: ubuntu-latest
       steps:
         - name: basic commands check
-          run: | 
+          run:
             echo "This is a sample workflow"
-            echo "created to check the workflow and its operations."
+            #echo "created to check the workflow and its operations."
