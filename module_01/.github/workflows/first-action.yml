@@ -1,10 +1,10 @@
-name: First Workflow
+name: basic workflow
 on: workflow_dispatch
 jobs:
-  first-job:
-    runs-on: ubuntu-latest
-    steps:
-      - name: Print greeting
-        run: echo "Hello World!"
-      - name: Print goodbye
-        run: echo "Done - bye!"
+  job-01:
+      runs-on: ubuntu-latest
+      steps:
+        - name: basic commands check
+          run: | 
+            echo "This is a sample workflow"
+            echo "created to check the workflow and its operations."
